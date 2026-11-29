@@ -23,9 +23,9 @@
 ## 👮 Legal
 
 * [⚙️ Regra Geral](legal/regra-geral.md)
-* [🚓 Polícia](legal/policia.md)
-* [🚑 INEM](legal/inem.md)
-* [🔧 Mecânico](legal/mecanico.md)
+* [🚓 LSPD](legal/lspd.md)
+* [🚑 EMS](legal/ems.md)
+* [🔧 Bennys](legal/bennys.md)
 
 ## 🕶️ Ilegal
 
