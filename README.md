@@ -1,6 +1,6 @@
-# NextWave | Roleplay
+# 🌊 NextWave | Roleplay
 
-Bem-vindo às regras oficiais da **NextWave RP**.
+Bem-vindo às regras oficiais da **NextWave | Roleplay**.
 
 {% hint style="warning" %}
 Ao jogar no servidor, aceitas estas regras. O desconhecimento não evita a punição.
