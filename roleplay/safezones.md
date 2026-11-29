@@ -1,4 +1,4 @@
-# 🛡️ Redzones e bom senso
+# 🛡️ Safezones
 
 A NextWave **não tem safezones**. Nenhum local te protege só por si, por isso esperamos que uses o **bom senso** e respeites o sítio onde estás.
 
@@ -20,10 +20,10 @@ Age como agirias na vida real. Antes de fazeres algo, pergunta-te: **o meu perso
 As **redzones** são as áreas **marcadas no mapa**. São zonas perigosas: ao entrares, assumes o risco de seres abordado, roubado ou atacado.
 {% endhint %}
 
-* Dentro de uma redzone, os confrontos **[A DEFINIR: precisam ou não de interação prévia]**.
+* Dentro de uma redzone, os confrontos **precisam de interação prévia**.
 * Não fiques à entrada ou à saída da redzone à espera de jogadores.
 * Não saias da redzone a meio de um confronto para fugir às consequências, nem arrastes o confronto para fora dela.
-* A polícia **[A DEFINIR: pode ou não entrar nas redzones]**.
+* A polícia **pode entrar em redzones**.
 
 ## Exemplos
 
@@ -38,5 +38,5 @@ As **redzones** são as áreas **marcadas no mapa**. São zonas perigosas: ao en
 ## Punições
 
 {% hint style="warning" %}
-O incumprimento é punido de acordo com a gravidade e a reincidência. Consulta a página **Punições**.
+O incumprimento é punido de acordo com a gravidade e a reincidência.
 {% endhint %}
