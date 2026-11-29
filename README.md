@@ -1,4 +1,4 @@
-# NextWave RP
+# NextWave | Roleplay
 
 Bem-vindo às regras oficiais da **NextWave RP**.
 
