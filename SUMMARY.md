@@ -4,12 +4,20 @@
 
 ## 📋 Informações gerais
 
-* [⚖️ Regras gerais](informacoes-gerais/regras-gerais.md)
-* [🎫 Tickets](informacoes-gerais/tickets.md)
-* [💬 Discord](informacoes-gerais/discord.md)
+## 🎭 Roleplay
+
+## 👮 Legal
+
+## 🕶️ Ilegal
+
+## 📦 Outros
 
 ***
 
+* [🗒️ | Informações Gerais](or-informacoes-gerais/README.md)
+  * [⚖️ Regras gerais](or-informacoes-gerais/regras-gerais.md)
+  * [🎫 Tickets](or-informacoes-gerais/tickets.md)
+  * [💬 Discord](or-informacoes-gerais/discord.md)
 * [🎭 | Roleplay](or-roleplay/README.md)
   * [❤️ Amor à vida](or-roleplay/amor-a-vida.md)
   * [🧠 Metagaming](or-roleplay/metagaming.md)
@@ -20,23 +28,16 @@
   * [🔌 Combat logging](or-roleplay/combat-logging.md)
   * [🔫 RDM e VDM](or-roleplay/rdm-vdm.md)
   * [🛡️ Safezones](or-roleplay/safezones.md)
-
-## 🎭 Roleplay
-
-## 👮 Legal
-
-* [⚙️ Regra Geral](legal/regra-geral.md)
-* [🚓 LSPD](legal/lspd.md)
-* [🚑 EMS](legal/ems.md)
-* [🔧 Bennys](legal/bennys.md)
-
-## 🕶️ Ilegal
-
-* [👥 Gangues](ilegal/gangues.md)
-* [💰 Assaltos](ilegal/assaltos.md)
-* [⛓️ Sequestros](ilegal/sequestros.md)
-* [🧪 Drogas](ilegal/drogas.md)
-
-## 📦 Outros
-
-* [👕 Aparência](outros/aparencia.md)
+* [👮 | Legal](or-legal/README.md)
+  * [⚙️ Regra Geral](or-legal/regra-geral.md)
+  * [🚓 LSPD](or-legal/lspd.md)
+  * [🚑 EMS](or-legal/ems.md)
+  * [🔧 Bennys](or-legal/bennys.md)
+* [🗡️ | Ilegal](or-ilegal/README.md)
+  * [👥 Gangues](or-ilegal/gangues.md)
+  * [💰 Assaltos](or-ilegal/assaltos.md)
+  * [⛓️ Sequestros](or-ilegal/sequestros.md)
+  * [🧪 Drogas](or-ilegal/drogas.md)
+* [📦 | Outros](or-outros/README.md)
+  * [👕 Aparência](or-outros/aparencia.md)
+  * [⭐ Regra de Ouro](or-outros/regra-de-ouro.md)
