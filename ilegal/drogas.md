@@ -1,4 +1,4 @@
-# Drogas
+# 🧪 Drogas
 
 Produção e venda de drogas.
 

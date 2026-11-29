@@ -1,4 +1,4 @@
-# Amor à vida
+# ❤️ Amor à vida
 
 O teu personagem tem medo de morrer e deve proteger a própria vida.
 
@@ -20,5 +20,6 @@ O teu personagem tem medo de morrer e deve proteger a própria vida.
 ## Punições
 
 {% hint style="warning" %}
-O incumprimento é punido de acordo com a gravidade e a reincidência. Consulta a página **Punições**.
+O incumprimento é punido de acordo com a gravidade e a reincidência.
 {% endhint %}
+

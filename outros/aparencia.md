@@ -1,4 +1,4 @@
-# Aparência
+# 👕 Aparência
 
 Regras para a criação do personagem.
 

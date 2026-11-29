@@ -1,4 +1,4 @@
-# Cop baiting
+# 🚨 Cop baiting
 
 Provocar a polícia sem motivo, só para criar uma perseguição.
 
@@ -19,5 +19,6 @@ Provocar a polícia sem motivo, só para criar uma perseguição.
 ## Punições
 
 {% hint style="warning" %}
-O incumprimento é punido de acordo com a gravidade e a reincidência. Consulta a página **Punições**.
+O incumprimento é punido de acordo com a gravidade e a reincidência.
 {% endhint %}
+

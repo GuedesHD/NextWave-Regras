@@ -1,4 +1,4 @@
-# Tickets
+# 🎫 Tickets
 
 Os tickets são o canal para denúncias, dúvidas, bugs e recursos.
 
@@ -6,12 +6,12 @@ Os tickets são o canal para denúncias, dúvidas, bugs e recursos.
 
 * Um ticket por assunto.
 * As denúncias precisam de provas em vídeo.
-* Prazo para denunciar: **[A DEFINIR]** horas depois do acontecimento.
+* Prazo para denunciar: **3** horas depois do acontecimento.
 * Não menciones a staff repetidamente; aguarda a resposta.
 * Provas editadas ou falsas são punidas.
 
 ## Punições
 
 {% hint style="warning" %}
-O incumprimento é punido de acordo com a gravidade e a reincidência. Consulta a página **Punições**.
+O incumprimento é punido de acordo com a gravidade e a reincidência.
 {% endhint %}

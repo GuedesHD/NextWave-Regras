@@ -1,4 +1,4 @@
-# Assaltos
+# 💰 Assaltos
 
 Regras para assaltos a lojas, joalharia e bancos.
 
@@ -10,13 +10,12 @@ Regras para assaltos a lojas, joalharia e bancos.
 
 ## Mínimos
 
-| Assalto | Polícias | Assaltantes (máximo) |
-|---|---|---|
-| Loja | **[A DEFINIR]** | **[A DEFINIR]** |
-| Joalharia | **[A DEFINIR]** | **[A DEFINIR]** |
-| Banco de Paleto | **[A DEFINIR]** | **[A DEFINIR]** |
-| Banco central | **[A DEFINIR]** | **[A DEFINIR]** |
-
+| Assalto         | Polícias         | Assaltantes (máximo) |
+| --------------- | ---------------- | -------------------- |
+| Loja            | **\[A DEFINIR]** | **\[A DEFINIR]**     |
+| Joalharia       | **\[A DEFINIR]** | **\[A DEFINIR]**     |
+| Banco de Paleto | **\[A DEFINIR]** | **\[A DEFINIR]**     |
+| Banco central   | **\[A DEFINIR]** | **\[A DEFINIR]**     |
 
 ## Punições
 

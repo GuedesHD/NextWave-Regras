@@ -1,4 +1,4 @@
-# Powergaming
+# 💪 Powergaming
 
 Fazer ações impossíveis na vida real ou tirar vantagem das mecânicas do jogo.
 
@@ -20,5 +20,5 @@ Fazer ações impossíveis na vida real ou tirar vantagem das mecânicas do jogo
 ## Punições
 
 {% hint style="warning" %}
-O incumprimento é punido de acordo com a gravidade e a reincidência. Consulta a página **Punições**.
+O incumprimento é punido de acordo com a gravidade e a reincidência.
 {% endhint %}

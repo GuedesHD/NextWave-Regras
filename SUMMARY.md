@@ -5,7 +5,6 @@
 ## 📋 Informações gerais
 
 * [⚖️ Regras gerais](informacoes-gerais/regras-gerais.md)
-* [🔨 Punições](informacoes-gerais/punicoes.md)
 * [🎫 Tickets](informacoes-gerais/tickets.md)
 * [💬 Discord](informacoes-gerais/discord.md)
 

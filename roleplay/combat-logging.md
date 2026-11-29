@@ -1,4 +1,4 @@
-# Combat logging
+# 🔌 Combat logging
 
 Sair do jogo para fugir a uma situação de roleplay.
 

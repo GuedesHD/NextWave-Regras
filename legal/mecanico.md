@@ -1,4 +1,4 @@
-# Mecânico
+# 🔧 Mecânico
 
 Regras para as oficinas.
 

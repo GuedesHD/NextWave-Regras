@@ -1,4 +1,4 @@
-# Lavagem de dinheiro
+# 💸 Lavagem de dinheiro
 
 O dinheiro sujo pode ser lavado nas máquinas das lavandarias.
 

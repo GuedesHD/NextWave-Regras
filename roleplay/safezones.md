@@ -1,10 +1,10 @@
-# Safezones
+# 🛡️ Safezones
 
 Locais onde não são permitidos crimes nem confrontos.
 
 ## Regras
 
-* Safezones: **[A DEFINIR]** (por exemplo, hospital e esquadra).
+* Safezones: **\[A DEFINIR]** (por exemplo, hospital e esquadra).
 * Não podes fugir para uma safezone no meio de uma ação.
 
 ## Exemplos

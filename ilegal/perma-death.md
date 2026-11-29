@@ -1,12 +1,12 @@
-# Perma death
+# ☠️ Perma death
 
 Morte definitiva de um personagem.
 
 ## Regras
 
-* Quando se aplica: **[A DEFINIR]**.
+* Quando se aplica: **\[A DEFINIR]**.
 * Exige provas e aprovação da staff.
-* Bens do personagem: **[A DEFINIR]**.
+* Bens do personagem: **\[A DEFINIR]**.
 
 ## Punições
 

@@ -1,13 +1,13 @@
-# Gangues
+# 👥 Gangues
 
 Regras para organizações criminosas.
 
 ## Regras
 
-* Máximo de membros por gangue: **[A DEFINIR]**.
+* Máximo de membros por gangue: **\[A DEFINIR]**.
 * Cada jogador pertence a uma só gangue.
 * A liderança responde pelo comportamento dos membros.
-* Intervalo entre guerras: **[A DEFINIR]**.
+* Intervalo entre guerras: **\[A DEFINIR]**.
 
 ## Punições
 

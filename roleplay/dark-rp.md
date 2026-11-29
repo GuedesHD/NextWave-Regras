@@ -1,4 +1,4 @@
-# Dark RP
+# 💀 Dark RP
 
 Temas extremos que não são aceites no servidor.
 
@@ -19,5 +19,5 @@ Temas extremos que não são aceites no servidor.
 ## Punições
 
 {% hint style="warning" %}
-O incumprimento é punido de acordo com a gravidade e a reincidência. Consulta a página **Punições**.
+O incumprimento é punido de acordo com a gravidade e a reincidência.
 {% endhint %}

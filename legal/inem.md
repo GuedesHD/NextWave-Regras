@@ -1,4 +1,4 @@
-# INEM
+# 🚑 INEM
 
 Regras para a equipa médica e para quem a chama.
 

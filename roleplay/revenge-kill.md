@@ -1,10 +1,10 @@
-# Revenge kill
+# 🔁 Revenge kill
 
-Depois de morreres, o teu personagem não se lembra do que levou à morte.
+Depois de morreres, o teu personagem não se lembra do que levou à morte (O servidor tem um sistema ).
 
 ## Regras
 
-* Não voltes ao local nem te vingues durante **[A DEFINIR]** minutos.
+* Não voltes ao local nem te vingues.
 
 ## Exemplos
 

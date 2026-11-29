@@ -1,4 +1,4 @@
-# Discord
+# 💬 Discord
 
 Regras do servidor de Discord da NextWave.
 
@@ -13,5 +13,5 @@ Regras do servidor de Discord da NextWave.
 ## Punições
 
 {% hint style="warning" %}
-O incumprimento é punido de acordo com a gravidade e a reincidência. Consulta a página **Punições**.
+O incumprimento é punido de acordo com a gravidade e a reincidência.
 {% endhint %}

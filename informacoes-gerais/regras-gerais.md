@@ -1,10 +1,9 @@
-# Regras gerais
+# ⚖️ Regras gerais
 
 Regras que se aplicam a todos, dentro do jogo, no Discord e nos tickets.
 
 ## Regras
 
-* Idade mínima: **[A DEFINIR]** anos.
 * Respeita todos os jogadores e a staff, dentro e fora do personagem.
 * É obrigatório ter um microfone funcional.
 * <mark style="color:red;">São proibidos cheats, scripts, bypass e o aproveitamento de bugs.</mark> Se encontrares um bug, comunica-o por ticket.
@@ -14,5 +13,6 @@ Regras que se aplicam a todos, dentro do jogo, no Discord e nos tickets.
 ## Punições
 
 {% hint style="warning" %}
-O incumprimento é punido de acordo com a gravidade e a reincidência. Consulta a página **Punições**.
+O incumprimento é punido de acordo com a gravidade e a reincidência.
 {% endhint %}
+
