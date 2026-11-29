@@ -17,7 +17,7 @@ O teu personagem está inconsciente, mas **ainda pode ser salvo**.
 O teu personagem **morreu** e regressa pelo hospital.
 
 * **Não se lembra** do que levou à morte, de quem esteve envolvido nem do local.
-* Não podes voltar ao local nem vingar-te durante **[A DEFINIR]** minutos.
+* Não podes voltar ao local nem vingar-te.
 {% endhint %}
 
 ## Exemplos
@@ -33,7 +33,5 @@ O teu personagem **morreu** e regressa pelo hospital.
 ## Punições
 
 {% hint style="warning" %}
-O incumprimento é punido de acordo com a gravidade e a reincidência. Consulta a página **Punições**.
+O incumprimento é punido de acordo com a gravidade e a reincidência.
 {% endhint %}
-
-

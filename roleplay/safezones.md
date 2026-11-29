@@ -4,7 +4,7 @@ Locais onde não são permitidos crimes nem confrontos.
 
 ## Regras
 
-* Safezones: **\[A DEFINIR]** (por exemplo, hospital e esquadra).
+* Safezones: **\[A DEFINIR]** O servidor não tem safezones (Usa o bom senso no local onde estás).
 * Não podes fugir para uma safezone no meio de uma ação.
 
 ## Exemplos

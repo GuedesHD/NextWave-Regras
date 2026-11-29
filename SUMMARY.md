@@ -22,6 +22,7 @@
 
 ## 👮 Legal
 
+* [⚙️ Regra Geral](legal/regra-geral.md)
 * [🚓 Polícia](legal/policia.md)
 * [🚑 INEM](legal/inem.md)
 * [🔧 Mecânico](legal/mecanico.md)
@@ -32,10 +33,7 @@
 * [💰 Assaltos](ilegal/assaltos.md)
 * [⛓️ Sequestros](ilegal/sequestros.md)
 * [🧪 Drogas](ilegal/drogas.md)
-* [💸 Lavagem de dinheiro](ilegal/lavagem-de-dinheiro.md)
-* [☠️ Perma death](ilegal/perma-death.md)
 
 ## 📦 Outros
 
 * [👕 Aparência](outros/aparencia.md)
-* [💎 VIP e compras](outros/vip-e-compras.md)
