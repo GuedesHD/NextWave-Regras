@@ -1,6 +1,6 @@
 # Table of contents
 
-* [🌊 NextWave RP](README.md)
+* [🌊 NextWave | Roleplay](README.md)
 
 ## 📋 Informações gerais
 
