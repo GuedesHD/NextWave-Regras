@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: NextWave Docs
+  structure:
+    - type: space
+      key: space-regras
+      title: Regras
+      path: regras
+      default: true
+      content:
+        directory: ./
